@@ -1,0 +1,5 @@
+- [Inicio](Home)
+- [Cómo se juega](Cómo-se-juega)
+- [Los datos](Los-datos)
+- [Arquitectura](Arquitectura)
+- [El pipeline](El-pipeline)
